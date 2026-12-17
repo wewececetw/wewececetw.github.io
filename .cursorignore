@@ -1,0 +1,19 @@
+# IDE / agent cache
+.vs/
+.claude/
+
+# Build output
+**/bin/
+**/obj/
+**/dist/
+**/build/
+**/out/
+
+# Binary noise
+*.dll
+*.pdb
+*.exe
+*.nupkg
+*.cache
+*.map
+*.log

@@ -1,0 +1,290 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Barron — 後端工程師作品集。約 5 年 PHP／Laravel 後端實務，專長金流對帳、權限架構與舊系統遷移，並持續拓展跨語言後端。">
+  <title>Barron · 後端工程師</title>
+  <link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body>
+
+  <header class="site-header">
+    <nav class="nav container">
+      <a class="nav-brand" href="#top">Barron</a>
+      <ul class="nav-links">
+        <li><a href="#about">關於</a></li>
+        <li><a href="#skills">專長</a></li>
+        <li><a href="#projects">作品</a></li>
+        <li><a href="#experience">經歷</a></li>
+        <li><a href="#contact">聯絡</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main id="top">
+
+    <!-- hero -->
+    <section class="hero">
+      <div class="container">
+        <p class="hero-eyebrow">Backend Engineer · Taipei, Taiwan</p>
+        <h1>Barron</h1>
+        <p class="hero-tagline">
+          主力為 PHP／Laravel 後端開發，約 5 年實務經驗，專長於金流串接與防重複入帳對帳、RBAC 權限架構、約 44 個模組舊系統遷移與 Jenkins CI/CD 自動化部署，並持續拓展跨語言後端實作。習慣先把需求整理成可驗證的規格再動手，交付前自己檢查結果。
+        </p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="https://github.com/wewececetw" target="_blank" rel="noopener">GitHub 作品</a>
+          <a class="btn btn-ghost" href="#projects">看作品</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- about -->
+    <section id="about" class="section">
+      <div class="container">
+        <h2 class="section-title">關於我</h2>
+        <div class="about-grid">
+          <p>
+            主力為 PHP／Laravel 後端開發，約 5 年實務。專長於金流串接與防重複入帳對帳（交易回調、失敗重試）、
+            RBAC 權限架構（含票券購買／轉贈／核銷的狀態流轉），以及約 44 個模組的舊系統遷移
+            （2 個月內從 CodeIgniter 遷到 Laravel）。另以 Jenkins 建立 CI/CD 自動化部署，
+            並持續拓展跨語言後端實作。
+          </p>
+          <p>
+            近一年用 Cursor、Claude Code 加速開發與除錯：AI 是加速工具，
+            程式怎麼改、結果對不對仍由我自己負責——修改前先確認需求、讀懂既有程式，
+            改完實際測試並留下紀錄。曾主導 GraphQL 讀書會，撰寫教材並帶領 6 位同事完成實作，
+            協助把 GraphQL 導入正式專案。
+          </p>
+        </div>
+        <ul class="fact-list">
+          <li><strong>尋找職位</strong>後端工程師為主，PHP／Laravel 與跨語言後端皆宜</li>
+          <li><strong>偏好環境</strong>自家產品或內部系統團隊，希望長期深耕 3–4 年，把一套系統做穩、做深</li>
+          <li><strong>其他經歷</strong>程式技能競賽兩度獲得銅牌，習慣長期自律累積</li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- skills -->
+    <section id="skills" class="section section-alt">
+      <div class="container">
+        <h2 class="section-title">專長</h2>
+        <div class="skills-grid">
+          <div class="skill-group">
+            <h3>後端</h3>
+            <ul>
+              <li>PHP・Laravel（約 5 年）</li>
+              <li>GraphQL（Lighthouse）・RESTful API</li>
+              <li>C#・ASP.NET Core（持續進修實作中）</li>
+            </ul>
+          </div>
+          <div class="skill-group">
+            <h3>資料與環境</h3>
+            <ul>
+              <li>MySQL</li>
+              <li>SQL 設計</li>
+              <li>Docker・Nginx</li>
+            </ul>
+          </div>
+          <div class="skill-group">
+            <h3>前端</h3>
+            <ul>
+              <li>Vue</li>
+            </ul>
+          </div>
+          <div class="skill-group">
+            <h3>工程實務</h3>
+            <ul>
+              <li>Jenkins CI/CD</li>
+              <li>Git</li>
+              <li>AI 輔助開發（Cursor／Claude Code／SDD）</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- projects -->
+    <section id="projects" class="section">
+      <div class="container">
+        <h2 class="section-title">作品</h2>
+        <p class="section-sub">全部公開於 GitHub，含 README、測試與 dev log。</p>
+
+        <div class="projects-grid">
+
+          <article class="project-card project-card--featured">
+            <h3>lighthouse-example</h3>
+            <p>
+              Laravel + Lighthouse GraphQL 實作：Sanctum token 登入／登出、User／Post
+              CRUD 與自訂驗證器、關聯查詢與欄位 rename、分頁與 N+1 觀察。
+              也是我在公司主導 GraphQL 讀書會時使用的教學範例。
+            </p>
+            <ul class="tag-list">
+              <li>PHP</li><li>Laravel</li><li>GraphQL</li>
+              <li>Lighthouse</li><li>Sanctum</li>
+            </ul>
+            <a class="card-link" href="https://github.com/wewececetw/lighthouse-example" target="_blank" rel="noopener">GitHub →</a>
+          </article>
+
+          <article class="project-card">
+            <h3>MiniAdmin Lab</h3>
+            <p>
+              自學 C# 的小型後台：會員與商品 CRUD、JWT 登入與角色權限（401／403），
+              後端 xUnit、前端 Vitest，每個功能先寫測試再實作。
+            </p>
+            <ul class="tag-list">
+              <li>ASP.NET Core</li><li>EF Core + SQLite</li><li>JWT</li>
+              <li>Angular</li><li>TDD</li>
+            </ul>
+            <a class="card-link" href="https://github.com/wewececetw/mini-admin-lab" target="_blank" rel="noopener">GitHub →</a>
+          </article>
+
+          <article class="project-card">
+            <h3>LowLatCast <span class="badge">v1.30 穩定版</span></h3>
+            <p>
+              跨平台區域網路音訊串流工具（Windows → macOS 即時播放），迭代 30+ 版本、
+              240+ commits：從 production log 定位緩衝震盪，用 server/client drain rate
+              數學模型把緩衝從 5–1005ms 震盪穩到 200–300ms。
+            </p>
+            <ul class="tag-list">
+              <li>Electron</li><li>Node.js</li><li>音訊串流</li>
+              <li>效能調校</li><li>CHANGELOG / 技術文件</li>
+            </ul>
+            <a class="card-link" href="https://github.com/wewececetw/LowLatCast" target="_blank" rel="noopener">GitHub →</a>
+          </article>
+
+        </div>
+
+        <p class="projects-more">
+          更多作品：
+          <a href="https://github.com/wewececetw/EtfTracker" target="_blank" rel="noopener">EtfTracker（ETF 定期定額追蹤）</a>・
+          <a href="https://github.com/wewececetw/newsfeed" target="_blank" rel="noopener">newsfeed（Next.js 新聞聚合）</a>・
+          <a href="https://github.com/wewececetw?tab=repositories" target="_blank" rel="noopener">全部 repos</a>
+        </p>
+      </div>
+    </section>
+
+    <!-- experience -->
+    <section id="experience" class="section section-alt">
+      <div class="container">
+        <h2 class="section-title">工作經歷</h2>
+        <p class="section-sub">任職之間的空窗，先後用於準備並參加程式技能競賽、獲得銅牌，以及其後調整職涯方向與充電進修，並以公開的後端作品持續實作。</p>
+
+        <ol class="timeline">
+          <li class="timeline-item timeline-item--gap">
+            <div class="timeline-meta">2026/9 – 現在</div>
+            <div class="timeline-body">
+              <h3>職涯調整與進修</h3>
+              <p>調整職涯方向與充電進修，並透過公開後端作品持續實作。</p>
+            </div>
+          </li>
+
+          <li class="timeline-item">
+            <div class="timeline-meta">2026/5 – 2026/8</div>
+            <div class="timeline-body">
+              <h3>後端工程師 · 創意思境股份有限公司</h3>
+              <ul>
+                <li>負責四個商業專案後端開發與維護（PHP／Laravel）</li>
+                <li>為企業官網建置 Jenkins CI/CD：git diff 只上傳異動檔案、部署結果推播 Google Chat</li>
+                <li>導入 Spec-driven 流程，以 Claude Code 輔助產出規格／測試／實作，人工 review 後合併</li>
+              </ul>
+            </div>
+          </li>
+
+          <li class="timeline-item">
+            <div class="timeline-meta">2025/9 – 2026/4</div>
+            <div class="timeline-body">
+              <h3>全端工程師 · 萬事達金流（GoMyPay）</h3>
+              <ul>
+                <li>2 個月內把約 44 個模組從 CodeIgniter 遷移至 Laravel，並重構核心模組</li>
+                <li>金流串接與對帳：交易回調、失敗重試、避免重複入帳</li>
+                <li>醫美後台角色＋資料範圍雙層授權，敏感操作留日誌；Docker + Nginx 部署多套系統</li>
+              </ul>
+            </div>
+          </li>
+
+          <li class="timeline-item timeline-item--gap">
+            <div class="timeline-meta">2025/1 – 2025/8</div>
+            <div class="timeline-body">
+              <h3>程式技能競賽與進修</h3>
+              <p>投入準備並參加程式技能競賽並獲得銅牌，賽後調整職涯方向與充電進修。</p>
+            </div>
+          </li>
+
+          <li class="timeline-item">
+            <div class="timeline-meta">2023/1 – 2024/12</div>
+            <div class="timeline-body">
+              <h3>後端工程師 · 膂盟資訊</h3>
+              <ul>
+                <li>Laravel + GraphQL（Lighthouse）開發票券購買、轉贈、核銷，WebSocket 即時通知</li>
+                <li>設計核銷狀態流轉與權限控管，於 API 層阻擋非法狀態變更</li>
+                <li>主導 GraphQL 讀書會：寫教材、帶 6 人實作，協助導入正式專案</li>
+              </ul>
+            </div>
+          </li>
+
+          <li class="timeline-item timeline-item--gap">
+            <div class="timeline-meta">2022/6 – 2022/12</div>
+            <div class="timeline-body">
+              <h3>程式技能競賽與進修</h3>
+              <p>投入準備並參加程式技能競賽並獲得銅牌，並持續精進後端技術。</p>
+            </div>
+          </li>
+
+          <li class="timeline-item">
+            <div class="timeline-meta">2020/9 – 2022/5</div>
+            <div class="timeline-body">
+              <h3>全端工程師 · 亞太普惠金融科技</h3>
+              <ul>
+                <li>維護 P2P 債券交易媒合後台（掛單／媒合／成交）</li>
+                <li>獨立建置站內外信雙通道發送系統、財務報表自動生成（Excel）</li>
+              </ul>
+            </div>
+          </li>
+
+          <li class="timeline-item">
+            <div class="timeline-meta">2019/7 – 2020/3</div>
+            <div class="timeline-body">
+              <h3>PHP 工程師 · 七優科技</h3>
+              <ul>
+                <li>獨立串接金流廠商 API：交易下單、回調驗證與對帳處理</li>
+              </ul>
+            </div>
+          </li>
+        </ol>
+
+        <h2 class="section-title section-title--sub">學歷</h2>
+        <ol class="timeline">
+          <li class="timeline-item">
+            <div class="timeline-meta">2015 – 2018</div>
+            <div class="timeline-body">
+              <h3>私立真理大學 · 資訊管理學系（學士）</h3>
+            </div>
+          </li>
+        </ol>
+      </div>
+    </section>
+
+    <!-- contact -->
+    <section id="contact" class="section">
+      <div class="container contact">
+        <h2 class="section-title">聯絡</h2>
+        <p>對後端職缺或合作有興趣，歡迎來信或在 GitHub 上找到我。</p>
+        <div class="contact-links">
+          <a class="btn btn-primary" href="mailto:wewececetw@gmail.com">wewececetw@gmail.com</a>
+          <a class="btn btn-ghost" href="https://github.com/wewececetw" target="_blank" rel="noopener">github.com/wewececetw</a>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <p>© <span id="year">2026</span> Barron · Built with plain HTML/CSS · Hosted on GitHub Pages</p>
+    </div>
+  </footer>
+
+  <script src="assets/js/main.js"></script>
+</body>
+</html>
