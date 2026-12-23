@@ -45,7 +45,7 @@
         <h2 class="section-title">關於我</h2>
         <div class="about-grid">
           <p>
-            主力為 PHP／Laravel 後端開發，約 5 年實務。專長於金流串接與防重複入帳對帳（交易回調、失敗重試）、
+            主力為 PHP／Laravel 後端開發，約 5 年實務。專長於金流串接與防重複入帳對帳（交易回調）、
             RBAC 權限架構（含票券購買／轉贈／核銷的狀態流轉），以及約 44 個模組的舊系統遷移
             （2 個月內從 CodeIgniter 遷到 Laravel）。另以 Jenkins 建立 CI/CD 自動化部署，
             並持續拓展跨語言後端實作。
@@ -129,12 +129,12 @@
           <article class="project-card">
             <h3>MiniAdmin Lab</h3>
             <p>
-              自學 C# 的小型後台：會員與商品 CRUD、JWT 登入與角色權限（401／403），
-              後端 xUnit、前端 Vitest，每個功能先寫測試再實作。
+              自學 C# 的小型後台：商品 CRUD 與會員列表／搜尋／新增、JWT 登入與角色權限（401／403）；
+              會員資料使用 EF Core + SQLite，前端使用 Angular。
             </p>
             <ul class="tag-list">
               <li>ASP.NET Core</li><li>EF Core + SQLite</li><li>JWT</li>
-              <li>Angular</li><li>TDD</li>
+              <li>Angular</li>
             </ul>
             <a class="card-link" href="https://github.com/wewececetw/mini-admin-lab" target="_blank" rel="noopener">GitHub →</a>
           </article>
@@ -197,7 +197,7 @@
               <h3>全端工程師 · 萬事達金流（GoMyPay）</h3>
               <ul>
                 <li>2 個月內把約 44 個模組從 CodeIgniter 遷移至 Laravel，並重構核心模組</li>
-                <li>金流串接與對帳：交易回調、失敗重試、避免重複入帳</li>
+                <li>金流串接與對帳：交易回調、避免重複入帳</li>
                 <li>醫美後台角色＋資料範圍雙層授權，敏感操作留日誌；Docker + Nginx 部署多套系統</li>
               </ul>
             </div>
